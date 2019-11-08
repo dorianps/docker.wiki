@@ -31,7 +31,7 @@ Using R3.6.1 with latest ANTsR/LESYMAP as of Nov 7, 2019 (installed via devtools
 
 ## Test:
 The machine was restarted before the test. The antivirus stopped. Docker and WSL were each tested in isolation, the competing solution was not active when testing each of them.     
-The docker image uses RStudio in the browser, therefore has a Gui. No gui was used in WSL to avoid an extra load of the WSL system.
+The docker image was tested through the available RStudio GUI. No GUI was used in WSL to avoid extra load of graphic computations.
 The code run on each solution:
 ```
 lesydata = file.path(find.package('LESYMAP'),'extdata')
