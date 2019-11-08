@@ -1,11 +1,7 @@
-If you need to use ANTsR in Windows you may ask which solution is faster when analyzing data: Docker or Windows Linux Subsystem? The following is a real-scenario test of the two solutions.
-
-## Rationale:
-Rather than testing single matrix computations, the test will try to make use of a real scenario of LESYMAP use, exploiting the default example reproducible on any computer with `example(lesymap)`.
-
-
+Which solution is faster when analyzing data in Windows: Docker or Windows Linux Subsystem? Here is a test using LESYMAP and ANTsR. This is the same analysis performed with `example(lesymap)`.
+    
 ## Test:
-The comptuer was restarted before the test. The antivirus stopped. Docker and WSL were each tested in isolation, the competing solution was not active when testing each of them. The computer was not used for anything else during the tests.      
+The computer was restarted before the test. The antivirus stopped. Docker and WSL were each tested in isolation, the competing solution was not active when testing each of them. The computer was not used for anything else during the tests.      
 The docker solution was tested through the available RStudio GUI. The WSL was tested in command line (no GUI) and no graphic computations were performed.
 The code run on each solution:
 ```
