@@ -67,6 +67,6 @@ Docker image: dorianps/lesymap:20191107 DIGEST:sha256:ecda5b2bd101faec53465f1b4c
 Using R3.6.1 with latest ANTsR/LESYMAP as of Nov 7, 2019 (installed via devtools)
 
 #### WSL solution
-Fresh install of Ubuntu 18.04 from Microsoft Sotre, and updated in full with `apt-get update && apt-get upgrade`.     
+Fresh install of Ubuntu 18.04 from Microsoft Store, and updated in full with `apt-get update && apt-get upgrade`.     
 Using R3.6.1 with latest ANTsR/LESYMAP as of Nov 7, 2019 (installed via devtools)
 
