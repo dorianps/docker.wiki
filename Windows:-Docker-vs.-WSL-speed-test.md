@@ -13,7 +13,7 @@ behavior = Sys.glob(file.path(lesydata, 'behavior', 'behavior.txt'))
 runtime = rep(NA,10)
 for (i in 1:10) runtime[i] = system.time(lesymap(filenames, behavior, method = 'BMfast'))['elapsed']
 ```
-After the test finished, the `runtime` data was exported with `dput(runtime)`.
+After the test finished, the `runtime` values were exported with `dput(runtime)`.
 
 ## Results:
 Values show seconds.
