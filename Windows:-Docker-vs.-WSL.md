@@ -1,4 +1,4 @@
-If you need to use ANTsR in Windows you may ask which solution is processes the data faster: Docker or Windows Linux Subsystem? The following is a real-scenario test of the two solutions.
+If you need to use ANTsR in Windows you may ask which solution is faster when analyzing data: Docker or Windows Linux Subsystem? The following is a real-scenario test of the two solutions.
 
 ### Machine
 ```
