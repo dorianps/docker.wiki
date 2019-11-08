@@ -19,8 +19,8 @@ BIOS Version/Date	Microsoft Corporation 234.2706.768, 4/18/2019
 ```
 
 #### Docker solution:
-Docker software v.2.1.0.4 (39773), Engine 19.03.4
-Docker software settings: 2 CPUs assigned, 3584Mb of memory
+Docker software v.2.1.0.4 (39773), Engine 19.03.4      
+Docker software settings: 2 CPUs assigned, 3584Mb of memory      
 Docker image: dorianps/lesymap:20191107 DIGEST:sha256:ecda5b2bd101faec53465f1b4cb7e0d1f895ab69f096cf655170013774c95b49
 Using R3.6.1 with latest ANTsR/LESYMAP as of Nov 7, 2019 (installed via devtools)
 
