@@ -30,7 +30,7 @@ Using R3.6.1 with latest ANTsR/LESYMAP as of Nov 7, 2019 (installed via devtools
 
 
 ## Test:
-The machine was restarted before the test. The antivirus stopped. Docker and WSL were each tested in isolation, the competing solution was not active when testing each of them.     
+The comptuer was restarted before the test. The antivirus stopped. Docker and WSL were each tested in isolation, the competing solution was not active when testing each of them. The computer was not used for anything else during the tests.      
 The docker image was tested through the available RStudio GUI. No GUI was used in WSL to avoid extra load of graphic computations.
 The code run on each solution:
 ```
