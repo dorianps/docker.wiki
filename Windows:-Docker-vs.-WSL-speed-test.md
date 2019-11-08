@@ -1,7 +1,7 @@
 Which solution is faster when analyzing data in Windows: Docker or Windows Linux Subsystem? Here is a test using LESYMAP and ANTsR. This is the same analysis performed with `example(lesymap)`.
     
 ## Test:
-The computer was restarted before the test. The antivirus stopped. Docker and WSL were each tested in isolation, the competing solution was not active when testing each of them. The computer was not used for anything else during the tests.      
+The test was conducted on a laptop, the computer was restarted before the test. The antivirus was stopped. Docker and WSL were each tested in isolation, the competing solution was not active when testing each of them. The computer was not used for anything else during the tests.      
 The docker solution was tested through the available RStudio GUI. The WSL was tested in command line (no GUI) and no graphic computations were performed.    
 A for loop was used to run 10 identical analyses as follows:
 ```
