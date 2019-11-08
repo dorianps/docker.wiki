@@ -2,8 +2,8 @@ Which solution is faster when analyzing data in Windows: Docker or Windows Linux
     
 ## Test:
 The computer was restarted before the test. The antivirus stopped. Docker and WSL were each tested in isolation, the competing solution was not active when testing each of them. The computer was not used for anything else during the tests.      
-The docker solution was tested through the available RStudio GUI. The WSL was tested in command line (no GUI) and no graphic computations were performed.
-The code run on each solution:
+The docker solution was tested through the available RStudio GUI. The WSL was tested in command line (no GUI) and no graphic computations were performed.    
+A for loop was used to run 10 identical analyses as follows:
 ```
 lesydata = file.path(find.package('LESYMAP'),'extdata')
 filenames = Sys.glob(file.path(lesydata, 'lesions', 'Subject*.nii.gz'))
@@ -12,7 +12,7 @@ behavior = Sys.glob(file.path(lesydata, 'behavior', 'behavior.txt'))
 runtime = rep(NA,10)
 for (i in 1:10) runtime[i] = system.time(lesymap(filenames, behavior, method = 'BMfast'))['elapsed']
 ```
-After the test is finished, the `runtime` data is exported with `dput(runtime)`.
+After the test finished, the `runtime` data was exported with `dput(runtime)`.
 
 ## Results:
 ```
