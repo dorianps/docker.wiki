@@ -1,5 +1,8 @@
 If you need to use ANTsR in Windows you may ask which solution is faster when analyzing data: Docker or Windows Linux Subsystem? The following is a real-scenario test of the two solutions.
 
+## Rationale:
+Rather than testing single matrix computations, the test will try to make use of a real scenario of LESYMAP use, exploiting the default example reproducible on any computer with `example(lesymap)`.
+
 ### Machine
 ```
 OS Name	Microsoft Windows 10 Pro
@@ -25,8 +28,6 @@ Using R3.6.1 with latest ANTsR/LESYMAP as of Nov 7, 2019 (installed via devtools
 Fresh install of Ubuntu 18.04 from Microsoft Sotre, and updated in full with `apt-get update && apt-get upgrade`.
 Using R3.6.1 with latest ANTsR/LESYMAP as of Nov 7, 2019 (installed via devtools)
 
-## Rationale:
-Rather than testing single matrix computations, the test will try to make use of a real scenario of LESYMAP use, exploiting the default example reproducible on any computer with `example(lesymap)`.
 
 ## Test:
 The machine was restarted before the test. The antivirus stopped. Docker and WSL were each tested in isolation, the competing solution was not active when testing each of them.     
