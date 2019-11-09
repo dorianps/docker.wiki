@@ -64,7 +64,7 @@ https://stackoverflow.com/questions/21889053/what-is-the-runtime-performance-cos
 
 ## Technical details
 #### Docker solution:
-Docker version 19.03.4-rc1, build 4ba2b1c606
+Docker version 19.03.4-rc1, build 4ba2b1c606      
 R v3.6.1
 ```
 package   * version    date       lib source                           
