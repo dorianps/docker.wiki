@@ -16,7 +16,7 @@ for (i in 1:10) runtime[i] = system.time(lesymap(filenames, behavior, method = '
 After the test finished, the `runtime` values were exported with `dput(runtime)`.
 
 ## Results:
-Values show seconds.
+Values indicate seconds.
 ```
 # docker container
 runtimeDOCKER = c(61.875, 53.622, 56.961, 55.859, 54.273, 54.482, 52.918, 55.779, 52.006, 54.552)
