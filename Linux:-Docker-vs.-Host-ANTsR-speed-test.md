@@ -69,21 +69,6 @@ Docker is as fast as a linux host system when running ANTsR. Docker even shows a
 ---
 
 ## Technical details
-#### Computer
-```
-OS Name	Microsoft Windows 10 Pro
-Version	10.0.18362 Build 18362
-Other OS Description 	Not Available
-OS Manufacturer	Microsoft Corporation
-System Name	LESIONTABLET5
-System Manufacturer	Microsoft Corporation
-System Model	Surface Pro
-System Type	x64-based PC
-System SKU	Surface_Pro_1796
-Processor	Intel(R) Core(TM) i7-7660U CPU @ 2.50GHz, 2496 Mhz, 2 Core(s), 4 Logical Processor(s)
-BIOS Version/Date	Microsoft Corporation 234.2706.768, 4/18/2019
-```
-
 #### Docker solution:
 Docker version 19.03.4-rc1, build 4ba2b1c606
 R v3.6.1
