@@ -3,7 +3,7 @@ Is ANTsR slower when running in docker compared to the host system itself? Let's
 ## Test:
 The test was conducted on a dual-CPU workstation with CentOS 7.     
 The host system used an installation of R3.5.0 with RStudio Desktop v1.1.456.    
-The docker container used an installation of R3.6.1 with RStudio Server accessed through the host Firefox browser.
+The docker container used an installation of R3.6.1 with RStudio Server accessed through the host's Firefox browser.
 10 runs of the same LESYMAP analysis were run, and the elapsed time was recorded for each run:
 ```
 lesydata = file.path(find.package('LESYMAP'),'extdata')
