@@ -1,4 +1,4 @@
-Is ANTsR slower when running in docker compared to the host system itself? Let's test it out on a linux machine
+Is ANTsR slower when running in docker compared to the host system itself? Let's test it on a linux machine
     
 ## Test:
 The test was conducted on a dual-CPU workstation with CentOS 7.    
