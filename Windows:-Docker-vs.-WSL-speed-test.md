@@ -37,8 +37,8 @@ runtimeWSL = c(87.46, 81.784, 84.053, 84.092, 84.048, 84.421, 84.0429999999999, 
  
  
  > slower = mean(data$wsl - data$docker)/mean(data$docker) * 100
-> print(paste0('WSL is ', round(slower,0), '% slower than the docker solution.'))
-[1] "WSL is 53% slower than the docker solution."
+> print(paste0('WSL needs ', round(slower,0), '% more time than the docker solution.'))
+[1] "WSL needs 53% more time than the docker solution."
 ```
 
 ## Conclusion
