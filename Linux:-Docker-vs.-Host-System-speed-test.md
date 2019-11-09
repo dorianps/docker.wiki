@@ -57,7 +57,7 @@ mean of x mean of y
 ```
     
 ## Conclusion
-Docker is as fast as a linux host system when running ANTsR. Docker even shows a slight performance advantage, but this difference is marginal and might be related to the different R versions (3.5.0 in host and 3.6.1 in docker). These results encourage the use of docker images routinely in linux to run ANTsR instances. No performance drops are expected. This result support similar claims of more rigorous tests:
+Docker is as fast as a linux host system when running ANTsR. Docker even shows a slight performance advantage, but this difference is marginal and might be related to the different R versions (3.5.0 in host and 3.6.1 in docker). These results encourage the use of docker images routinely in linux to run ANTsR instances. No performance drops are expected. This result supports similar findings reported online:
 https://stackoverflow.com/questions/21889053/what-is-the-runtime-performance-cost-of-a-docker-container
 
 ---
