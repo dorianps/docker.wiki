@@ -1,4 +1,4 @@
-Is ANTsR slower when running in docker compared to the host system itself? Results show there is no performance difference between docker and the system host.
+Is ANTsR slower when running in docker compared to the host system itself? Let's test it out on a linux machine
     
 ## Test:
 The test was conducted on a dual-CPU workstation with CentOS 7.    
@@ -16,7 +16,7 @@ After the test finished, the `runtime` values were exported with `dput(runtime)`
 ## Results:
 Values show seconds.
 ```
-# host system itslef (CentOS 7)
+# host system
 runtimeHOST = c(59.5020000000004, 63.585, 62.1729999999998, 57.6509999999998, 61.9340000000002, 58.413, 59.5209999999997, 64.0099999999998, 58.297, 58.3209999999999)
 
 # docker container
@@ -36,7 +36,9 @@ runtimeDOCKER = c(55.996, 62.935, 56.132, 63.205, 55.942, 57.584, 55.43500000000
  > slower = mean(data$docker - data$host)/mean(data$host) * 100
 > print(paste0('Docker is ', round(slower,0), '% slower than the host system.'))
 [1] "Docker is -4% slower than the host system solution."
-
+```
+Run a couple of statistical tests on performance values:
+```
 # run non-parametric wilcoxon test. Result is significant but t-test does not support it below.
 > wilcox.test(data$docker, data$host)
 
@@ -82,6 +84,7 @@ package   * version    date       lib source
 
 #### Host system
 ```
+Intel(R) Xeon(R) Gold 6142 CPU @ 2.60GHz
 CentOS Linux release 7.7.1908 (Core)
 NAME="CentOS Linux"
 VERSION="7 (Core)"
