@@ -42,7 +42,7 @@ runtimeWSL = c(87.46, 81.784, 84.053, 84.092, 84.048, 84.421, 84.0429999999999, 
 ```
 
 ## Conclusion
-Ubuntu on WSL needs 53% more time than a docker container to run the same LESYMAP example. What exactly takes more time was not investigated; could be the filesystem, the access to the CPU, the access to memory, etc. The WSL solution did not use RStudio either, therefore there was no graphic processing to hinder processing. Microsoft is working on an improved WSL version, called WSL 2, but for now WSL is not fast enough to compare with docker containers. In WSL, the user must install and update ANTsR, and it might be [a struggle to make RStudio work properly](https://github.com/rstudio/rstudio/issues/3615#issuecomment-427914311), while the docker container has all these tools ready to go in a faster solution (both to start using and to process data).
+Ubuntu on WSL needs 53% more time than a docker container to run the same LESYMAP example. What exactly takes more time was not investigated; could be the filesystem, the access to the CPU, the access to memory, etc. The WSL solution did not use RStudio either, therefore there was no graphic processing to hinder processing. Microsoft is working on an improved WSL version, called WSL 2, but for now WSL is not fast enough to compare with docker containers. In WSL, the user must install and update ANTsR, and it might be [a struggle to make RStudio work properly](https://github.com/rstudio/rstudio/issues/3615#issuecomment-427914311), while the docker container has all these tools ready to go in a faster solution (both from an installation and from a processing perspective).
 
 ---
 
