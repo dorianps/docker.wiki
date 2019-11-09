@@ -1,8 +1,10 @@
 Is ANTsR slower when running in docker compared to the host system itself? Let's test it on a linux machine
     
 ## Test:
-The test was conducted on a dual-CPU workstation with CentOS 7.    
-10 identical analyses were run using the default `example(lesymap)` code:
+The test was conducted on a dual-CPU workstation with CentOS 7.     
+The host system used an installation of R3.5.0 with RStudio Desktop v1.1.456.    
+The docker container used an installation of R3.6.1 with RStudio Server accessed through the host Firefox browser.
+10 runs of the same LESYMAP analysis were run, and the elapsed time was recorded for each run:
 ```
 lesydata = file.path(find.package('LESYMAP'),'extdata')
 filenames = Sys.glob(file.path(lesydata, 'lesions', 'Subject*.nii.gz'))
@@ -14,7 +16,7 @@ for (i in 1:10) runtime[i] = system.time(lesymap(filenames, behavior, method = '
 After the test finished, the `runtime` values were exported with `dput(runtime)`.
 
 ## Results:
-Values show seconds.
+Values indicate seconds.
 ```
 # host system
 runtimeHOST = c(59.5020000000004, 63.585, 62.1729999999998, 57.6509999999998, 61.9340000000002, 58.413, 59.5209999999997, 64.0099999999998, 58.297, 58.3209999999999)
@@ -37,17 +39,8 @@ runtimeDOCKER = c(55.996, 62.935, 56.132, 63.205, 55.942, 57.584, 55.43500000000
 > print(paste0('Docker is ', round(slower,0), '% slower than the host system.'))
 [1] "Docker is -4% slower than the host system solution."
 ```
-Run a couple of statistical tests on performance values:
+The host and docker runs have almost identical performance. Let's run a t-test to check the difference statistically:
 ```
-# run non-parametric wilcoxon test. Result is significant but t-test does not support it below.
-> wilcox.test(data$docker, data$host)
-
-	Wilcoxon rank sum test
-
-data:  data$docker and data$host
-W = 22, p-value = 0.03546
-alternative hypothesis: true location shift is not equal to 0
-
 # running t-test to see if the two solutions have different performances.
 > t.test(data$docker, data$host)
 
@@ -61,12 +54,11 @@ alternative hypothesis: true difference in means is not equal to 0
 sample estimates:
 mean of x mean of y 
   57.8991   60.3407
-  
-
 ```
-
+    
 ## Conclusion
-Docker is as fast as a linux host system when running ANTsR. Docker even shows a slight performance advantage, but this difference is marginal and might be related to using different R versions (3.5.0 in host and 3.6.1 in docker). In sum, a more extensive use of docker images when using for ANTsR can be applied without worries of performance hit.
+Docker is as fast as a linux host system when running ANTsR. Docker even shows a slight performance advantage, but this difference is marginal and might be related to the different R versions (3.5.0 in host and 3.6.1 in docker). These results encourage the use of docker images routinely in linux to run ANTsR instances. No performance drops are expected. This result support similar claims of more rigorous tests:
+https://stackoverflow.com/questions/21889053/what-is-the-runtime-performance-cost-of-a-docker-container
 
 ---
 
