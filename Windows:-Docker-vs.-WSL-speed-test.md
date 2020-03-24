@@ -1,4 +1,5 @@
-Which solution is faster when analyzing data in Windows: Docker or Windows Linux Subsystem? Here is a test using LESYMAP and ANTsR. This is the same analysis performed with `example(lesymap)`.
+Which solution is faster when analyzing data in Windows: Docker or Windows Linux Subsystem? Here is a test using LESYMAP and ANTsR. This is the same analysis performed with `example(lesymap)`.  
+**For the new updated test on WSL2, go to [the bottom of the page](#update-2020-03-23).**
     
 ## Test:
 The test was conducted on a laptop, the computer was restarted before the test. The antivirus was stopped. Docker and WSL were each tested in isolation, the competing solution was not active when testing each of them. The computer was not used for anything else during the tests.      
@@ -98,5 +99,18 @@ runtimeWSL2 = c(48.148, 47.749, 47.354, 46.628, 47.351, 46.025, 45.464, 44.923, 
 > print(paste0('WSL needs ', round(slower,0), '% more time than the docker solution.'))
 [1] "WSL needs -4% more time than the docker solution."
 ```
-**WSL2 has a similar performance to docker.**
-These results open the way for using WSL2 and Docker for similar data processing purposes. However, setting up and maintaining a local Linux in WSL2 requires time and patience (it took me some hours today to make RStudio work in WSL2). It should not be forgotten that WSL2 does not offer a reproducible environment; what you do in WSL2 is tied to the libraries and software versions available at that moment in time. To enable reproducible analyses, you still need to use Docker. In sum, WSL2 is more suitable for local testing and ad-hoc data processing, while Docker is more suitable for data processing in a rigorously controlled environment that does not mutate in time. It is, however, very good that the two solutions now are comparable in terms of performance.
+#### Computer
+```
+OS Name	Microsoft Windows 10 Pro
+Version	10.0.19041 Build 19041
+Other OS Description 	Not Available
+OS Manufacturer	Microsoft Corporation
+System Manufacturer	System manufacturer
+System Model	System Product Name
+System Type	x64-based PC
+System SKU	To be filled by O.E.M.
+Processor	Intel(R) Core(TM) i7-2600K CPU @ 3.40GHz, 3401 Mhz, 4 Core(s), 8 Logical Processor(s)
+```
+
+**WSL2 has a similar performance to docker.**  
+This means that you can use WSL2 and Docker without losing performance with neither of them. However, setting up and maintaining a local Linux in WSL2 requires time and patience (it took me some hours today to make RStudio work in WSL2). Do not forget that WSL2 is a local installation, not a reproducible environment. Analyses run in WSL2 will be tied to the version of the libraries and software you have installed. Docker gives a full container that can be used for reproducible data analyses. In short, WSL2 can be useful for ad-hoc local data processing of a single user, while Docker can be useful for massive deployment and collaborative data processing (i.e., two users or computers will be able to use the same identical environment).
